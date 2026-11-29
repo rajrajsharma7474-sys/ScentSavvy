@@ -60,7 +60,6 @@ Java can be installed separately using the Oracle Java download link above.
 
 ## Installation
 
-Installation and Running
 
 Clone the repository:
 
