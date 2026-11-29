@@ -99,7 +99,11 @@ To rerun ScentSavvy, make sure you are inside the ScentSavvy directory in your t
 
 ``` bash 
 mvn org.codehaus.mojo:exec-maven-plugin:3.5.0:java -Dexec.mainClass=Main
+
 ```
+### Operating System Compatibility
+
+ScentSavvy was developed and tested on macOS using Java JDK 27. The application uses standard Java libraries and is expected to run on Windows and Linux with Java JDK 27 or newer and Maven installed. However, it has not yet been independently tested on those operating systems.
 
 
 ## Usage
