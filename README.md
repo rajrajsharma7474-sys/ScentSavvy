@@ -148,7 +148,7 @@ During development, I made a few changes to the original plan to make the applic
 
 ## Demo
 
-Final project video walkthrough: [Youtube CS193 Final Project](https://youtu.be/d_-J3mrRHS8?si=N9Uoq3HdKzkXIcSg)
+Final project video walkthrough: [Youtube CS193 Final Project](https://youtu.be/lj4IHEQ2_Rg?si=_Y9vCTSvtbHZcfo5)
 
 ## Author
 
