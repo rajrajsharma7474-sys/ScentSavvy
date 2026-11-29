@@ -41,7 +41,7 @@ Finding accurate fragrance information can be difficult because perfume notes ar
 
 Before running ScentSavvy, make sure you have:
 
-- Java JDK 25 or newer: [Oracle Java Downloads](https://www.oracle.com/java/technologies/downloads/)
+- Java JDK 27 : [Oracle Java Downloads](https://www.oracle.com/java/technologies/downloads/)
 - Maven: [Maven Installation Guide](https://maven.apache.org/install.html)
 - Git: [Git Installation Guide](https://git-scm.com/install/)
 - An internet connection.
