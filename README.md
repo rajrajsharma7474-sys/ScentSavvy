@@ -46,8 +46,8 @@ Before running ScentSavvy, make sure you have:
 - Git: [Installation Guide](https://git-scm.com/install/)
 - An internet connection.
 - Gson is downloaded automatically by Maven using the dependency in pom.xml. No separate Gson installation or API key is required.
-- 
-## Optional: macOS Installation Using Homebrew
+
+**Optional: macOS Installation Using Homebrew**
 Mac users can install Maven and Git using [Homebrew](https://brew.sh/).
 
 ```bash
