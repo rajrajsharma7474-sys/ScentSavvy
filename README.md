@@ -41,10 +41,22 @@ Finding accurate fragrance information can be difficult because perfume notes ar
 
 Before running ScentSavvy, make sure you have:
 
-- Java JDK 25 or newer.
-- Maven.
+- Java JDK 25 or newer:[Oracle Java Downloads](https://www.oracle.com/java/technologies/downloads/)
+- Maven: [Maven Installation Guide](https://maven.apache.org/install.html)
+- Git: [Installation Guide](https://git-scm.com/install/)
 - An internet connection.
 - Gson is downloaded automatically by Maven using the dependency in pom.xml. No separate Gson installation or API key is required.
+- 
+## Optional: macOS Installation Using Homebrew
+Mac users can install Maven and Git using [Homebrew](https://brew.sh/).
+
+```bash
+brew install maven
+brew install git
+```
+
+Java can be installed separately using the Oracle Java download link above.
+
 
 ## Installation
 
@@ -111,15 +123,27 @@ The exact perfume information and search results depend on the information retur
 - [x] Display up to five matching perfume search results.
 - [x] Allow users to select a perfume and retrieve its details.
 - [x] Display fragrance notes, including top, heart, and base notes when available.
-- [x] Display additional perfume information, such as fragrance family, character, recommended seasons, recommended times, and signature materials.
+- [x] (Schedule feature) Display additional perfume information, such as fragrance family, character, recommended seasons, recommended times, and signature materials.
 - [x] Handle invalid input, unsuccessful searches, and API errors.
-- [x] Add perfume brand search to make finding fragrances easier.
+- [x] (Schedule feature)Add perfume brand search to make finding fragrances easier.
 - [ ] Allow users to compare fragrance notes across multiple perfumes.
 - [ ] Let users save and manage their favorite perfumes.
 - [ ] Keep a history of previously searched perfumes.
 - [ ] Improve search suggestions for incomplete or misspelled perfume names.
 - [ ] Introduce personalized perfume recommendations based on user preferences.
 - [ ] Develop a graphical user interface (GUI) for a more interactive experience.
+
+## Project Changes and Design Decisions
+
+During development, I made a few changes to the original plan to make the application simpler and easier to use.
+
+- **User Input:** Originally, I planned to create a separate User Scanner class to handle user input. However, Java 27 already provides IO.readln() and IO.println(), so I used those instead of creating another class.
+
+- **Project Structure:** At first, most of the application logic was inside the main() method. I later separated it into different methods for searching perfumes, displaying results, checking user selections, retrieving perfume details, and displaying the information. This made the code easier to read and manage.
+
+- **Perfume Search Flow:** Originally, users could continue searching if fragrance notes were unavailable. I changed this so the application ends after displaying the available perfume information. I felt there was no need to keep the user in the program once they had received the information available for the perfume they are interested in. For example, if someone searches for a particular perfume because they want to know its fragrance notes, but those notes aren't available, there is no need to make them go through another search when the information they came for cannot be provided.
+
+- **Brand Search:** I originally included brand searching as a schedule feature in my plan. However, when implementing the perfume search, I realized that the same search functionality could also accept brand names. The Scento API handles the search and returns matching perfumes, so I didn't need to write additional code or create a separate search feature.
 
 ## Demo
 
